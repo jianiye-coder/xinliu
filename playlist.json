@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "note": "心流岛学习歌单。每 3 天由定时任务自动加入新的 B 站视频（核对过 BV 号）。网页打开时会把这里的新歌并进你的歌单，你删掉的不会再加回来。",
  "items": [
   {
@@ -369,6 +369,46 @@
    "len": "44:48",
    "vocal": true,
    "added": "2026-11-28"
+  },
+  {
+   "bv": "BV1h8tnzhEzs",
+   "title": "欧美R&B 50首精选",
+   "kind": "R&B",
+   "len": "3:03:15",
+   "vocal": true,
+   "added": "2026-12-01"
+  },
+  {
+   "bv": "BV1gG411D7iz",
+   "title": "爵士女声 Vocal Jazz Hits",
+   "kind": "爵士",
+   "len": "3:06:49",
+   "vocal": true,
+   "added": "2026-12-01"
+  },
+  {
+   "bv": "BV1ff8qzaETC",
+   "title": "夜晚舒缓爵士女声歌单",
+   "kind": "爵士",
+   "len": "58:33",
+   "vocal": true,
+   "added": "2026-12-01"
+  },
+  {
+   "bv": "BV1WWk2BrEF6",
+   "title": "Neo Soul 温柔律动一小时",
+   "kind": "Soul",
+   "len": "49:23",
+   "vocal": true,
+   "added": "2026-12-01"
+  },
+  {
+   "bv": "BV1RK4y1U78L",
+   "title": "深夜学习小众英语歌单",
+   "kind": "英文 · 流行R&B",
+   "len": "3:10:01",
+   "vocal": true,
+   "added": "2026-12-01"
   }
  ]
 }
