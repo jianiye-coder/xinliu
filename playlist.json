@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-04",
  "note": "心流岛学习歌单。每 3 天由定时任务自动加入新的 B 站视频（核对过 BV 号）。网页打开时会把这里的新歌并进你的歌单，你删掉的不会再加回来。",
  "items": [
   {
@@ -409,6 +409,46 @@
    "len": "3:10:01",
    "vocal": true,
    "added": "2026-12-01"
+  },
+  {
+   "bv": "BV1nV4y1V72u",
+   "title": "Lianne La Havas 现场合集",
+   "kind": "Soul · 民谣",
+   "len": "3:56:11",
+   "vocal": true,
+   "added": "2026-12-04"
+  },
+  {
+   "bv": "BV19uR8YDEsF",
+   "title": "陶喆25首4K神级现场",
+   "kind": "陶喆 · R&B",
+   "len": "1:57:18",
+   "vocal": true,
+   "added": "2026-12-04"
+  },
+  {
+   "bv": "BV1eG4y1n7Dy",
+   "title": "Sade 金曲精选",
+   "kind": "Soul · 爵士",
+   "len": "1:24:09",
+   "vocal": true,
+   "added": "2026-12-04"
+  },
+  {
+   "bv": "BV1YX4y1B73t",
+   "title": "Sade《Love Deluxe》专辑",
+   "kind": "Soul · 爵士",
+   "len": "46:00",
+   "vocal": true,
+   "added": "2026-12-04"
+  },
+  {
+   "bv": "BV1Kx1WzkEk1",
+   "title": "欧美R&B天花板合集",
+   "kind": "R&B",
+   "len": "37:49",
+   "vocal": true,
+   "added": "2026-12-04"
   }
  ]
 }
