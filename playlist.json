@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "note": "心流岛学习歌单。每 3 天由定时任务自动加入新的 B 站视频（核对过 BV 号）。网页打开时会把这里的新歌并进你的歌单，你删掉的不会再加回来。",
  "items": [
   {
@@ -449,6 +449,46 @@
    "len": "37:49",
    "vocal": true,
    "added": "2026-12-04"
+  },
+  {
+   "bv": "BV1xh9fByEfM",
+   "title": "方大同全录音室专辑整轨",
+   "kind": "方大同",
+   "len": "10:56:36",
+   "vocal": true,
+   "added": "2026-12-07"
+  },
+  {
+   "bv": "BV1cUkCzmEPi",
+   "title": "Neo-Soul & Funk 专注歌单",
+   "kind": "Soul · Funk",
+   "len": "50:50",
+   "vocal": true,
+   "added": "2026-12-07"
+  },
+  {
+   "bv": "BV1MrzJBeEQW",
+   "title": "中英文混合R&B歌单",
+   "kind": "R&B",
+   "len": "53:55",
+   "vocal": true,
+   "added": "2026-12-07"
+  },
+  {
+   "bv": "BV1huHA6JESB",
+   "title": "秋日人声爵士歌单",
+   "kind": "爵士",
+   "len": "5:33:27",
+   "vocal": true,
+   "added": "2026-12-07"
+  },
+  {
+   "bv": "BV1bxScYUEZf",
+   "title": "Hayd 成都场全录像",
+   "kind": "Hayd",
+   "len": "57:00",
+   "vocal": true,
+   "added": "2026-12-07"
   }
  ]
 }
